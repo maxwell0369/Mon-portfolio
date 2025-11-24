@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block title %}Accueil — Mon Portfolio{% endblock %}
+{% block content %}
+  <div class="jumbotron py-5">
+    <h1 class="display-5">Bonjour — je suis développeur</h1>
+    <p class="lead">Bienvenue sur mon portfolio dynamique construit avec Flask.</p>
+    <p><a class="btn btn-primary" href="{{ url_for('projects') }}">Voir mes projets</a></p>
+  </div>
+{% endblock %}

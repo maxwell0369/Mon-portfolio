@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}Contact — Mon Portfolio{% endblock %}
+{% block content %}
+  <h2>Contact</h2>
+  <form method="post">
+    <div class="mb-3">
+      <label class="form-label">Nom</label>
+      <input class="form-control" name="name" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input class="form-control" type="email" name="email" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Message</label>
+      <textarea class="form-control" name="message" rows="5" required></textarea>
+    </div>
+    <button class="btn btn-primary" type="submit">Envoyer</button>
+  </form>
+{% endblock %}

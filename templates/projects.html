@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}Projets — Mon Portfolio{% endblock %}
+{% block content %}
+  <h2>Projets</h2>
+  <div class="row">
+    {% for p in projects %}
+      <div class="col-md-6 mb-3">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">{{ p.title }}</h5>
+            <p class="card-text">{{ p.excerpt|safe }}</p>
+            <a href="{{ url_for('project', slug=p.slug) }}" class="btn btn-outline-primary">Lire</a>
+          </div>
+        </div>
+      </div>
+    {% else %}
+      <p>Aucun projet trouvé.</p>
+    {% endfor %}
+  </div>
+{% endblock %}
